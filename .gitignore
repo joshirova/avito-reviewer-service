@@ -1,0 +1,6 @@
+venv/
+.env
+reviewer.db
+__pycache__/
+*.pyc
+.DS_Store
